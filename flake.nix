@@ -8,7 +8,10 @@
     in
     {
       nixosConfigurations.laptop = inputs.nixpkgs.lib.nixosSystem {
-        modules = [];
+        system = "x86_64-linux";
+        modules = [
+          hosts/laptop
+        ];
       };
     };
 }
