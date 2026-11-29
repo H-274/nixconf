@@ -7,11 +7,14 @@
       inputs = (import ./.tack) { overrides = args.tackOverrides or {}; };
     in
     {
-      nixosConfigurations.laptop = inputs.nixpkgs.lib.nixosSystem {
-        system = "x86_64-linux";
-        modules = [
-          hosts/laptop
-        ];
+      nixosConfigurations = {
+        laptop = inputs.nixpkgs.lib.nixosSystem {
+          system = "x86_64-linux";
+          specialArgs = { inherit inputs; };
+          modules = [
+            ./hosts/laptop
+          ];
+        };
       };
     };
 }

@@ -18,7 +18,7 @@
     github-cli
     firefox
   ] ++ [
-    inputs.drift.packages.${pkgs.stdenv.hostPlatform.system}.default
+    # inputs.drift.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   # Battery stuff
@@ -37,7 +37,7 @@
   boot.loader.systemd-boot.enable = true;
 
   # Time zone
-  time.timeZone "America/Toronto";
+  time.timeZone = "America/Toronto";
 
   # I18N
   i18n.defaultLocale = "en_CA.UTF-8";
