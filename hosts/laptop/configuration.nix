@@ -18,7 +18,7 @@
     github-cli
     firefox
   ] ++ [
-    # inputs.drift.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.drift.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   # Battery stuff
