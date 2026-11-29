@@ -26,9 +26,6 @@ nixpkgs = "nixpkgs"
 [inputs.nixpkgs]
 url = "gh:nixos/nixpkgs/nixos-unstable"
 
-[inputs.flake-parts]
-url = "gh:hercules-ci/flake-parts"
-
 [inputs.home-manager]
 url = "gh:nix-community/home-manager"
 
