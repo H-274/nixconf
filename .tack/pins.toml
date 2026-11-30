@@ -41,5 +41,8 @@ url = "gh:noctalia-dev/noctalia-greeter"
 [inputs.drift]
 url = "gh:socatlolmeow/drift"
 
+[inputs.disko]
+url = "gh:nix-community/disko/latest"
+
 [tack]
 recomposable = true
