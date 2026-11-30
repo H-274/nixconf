@@ -1,4 +1,7 @@
-{ inputs, pkgs, ... }: {
+{ inputs, pkgs, ... }: let
+  system = pkgs.stdenv.hostPlatform.system;
+in
+{
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   system.stateVersion = "26.05";
 
@@ -18,7 +21,7 @@
     github-cli
     firefox
   ] ++ [
-    inputs.drift.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.drift.packages.${system}.default
   ];
 
   # Battery stuff

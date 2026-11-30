@@ -2,7 +2,7 @@
   description = "";
 
   outputs =
-    { self, ... }@args:
+    { self, disko, ... }@args:
     let
       inputs = (import ./.tack) { overrides = args.tackOverrides or {}; };
     in
@@ -13,6 +13,7 @@
           specialArgs = { inherit inputs; };
           modules = [
             ./hosts/laptop
+            disko.nixosModules.disko
           ];
         };
       };
