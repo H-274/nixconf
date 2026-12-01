@@ -1,4 +1,5 @@
 { inputs, pkgs, ... }: let
+  home = ../../home/profiles/laptop;
   system = pkgs.stdenv.hostPlatform.system;
 in
 {
@@ -9,11 +10,11 @@ in
 
   imports = [
     inputs.noctalia-greeter.nixosModules.default
+
+    home
   ];
 
-  programs = {
-    fish.enable = true;
-  };
+  programs.tack.enable = true;
 
   environment.systemPackages = with pkgs; [
     nitch

@@ -5,6 +5,7 @@
       name = "AtkynsonMono Nerd Font";
       package = pkgs.nerd-fonts.atkynson-mono;
     };
+    settings.shell = "fish";
 
     shellIntegration.enableFishIntegration = config.programs.fish.enable;
     settings = {
