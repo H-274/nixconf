@@ -1,7 +1,8 @@
 {
   imports = [
-    ./configuration.nix
-    ./disko.nix
     ../../system
+    ./configuration.nix
+    ./hardware-configuration.nix
+    ./disko.nix
   ];
 }
