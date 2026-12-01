@@ -1,6 +1,7 @@
 { inputs, pkgs, ... }: let
-  home = ../../home/profiles/laptop;
   system = pkgs.stdenv.hostPlatform.system;
+  home = ../../home/profiles/laptop;
+  mangowm = ../../system/desktop/mangowm.nix;
 in
 {
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
@@ -12,6 +13,7 @@ in
     inputs.noctalia-greeter.nixosModules.default
 
     home
+    mangowm
   ];
 
   programs.tack.enable = true;
