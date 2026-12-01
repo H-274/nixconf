@@ -5,7 +5,7 @@
 #  disko.devices.disk.main.device = "/dev/sda";
 # }
 {
-  disko.devices.disk.main.device = "/dev/sda";
+  disko.devices.disk.main.device = "/dev/nvme0n1";
   disko.devices = {
     disk = {
       main = {
