@@ -14,7 +14,8 @@
 
     imports = [
       inputs.catppuccin.homeModules.catppuccin
-      ../../shell/noctalia.nix
+      ../../mangowm
+      ../../noctalia
 
       ../../terminal/kitty.nix
       ../../terminal/shell/fish.nix
