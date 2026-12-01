@@ -19,25 +19,25 @@
     "type": "github",
     "owner": "socatlolmeow",
     "repo": "drift",
-    "rev": "1492869d0c6c532e6666368eff2962e1c41c59ee",
-    "narHash": "sha256-m/5hNLxo+BO2OPkhu8J6+uQ+PE8D8f9fsUOsK1kR0Qo=",
-    "lastModified": 1795904036
+    "rev": "95071ea0c350619c03e2966cf7bbd5876a37d43c",
+    "narHash": "sha256-hwZjpu8zkRXEIjQYPYe+oyoJAJq5F2FlmCJJvbVC784=",
+    "lastModified": 1796041250
   },
   "home-manager": {
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
-    "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
-    "lastModified": 1795827905
+    "rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
+    "narHash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c=",
+    "lastModified": 1796066311
   },
-  "hyprland": {
+  "mangowm": {
     "type": "github",
-    "owner": "hyprwm",
-    "repo": "Hyprland",
-    "rev": "f27119f9d896f37d84fdf325e8a361b3f68fd9a9",
-    "narHash": "sha256-FSyz66v9u+/14vhQswJpXqy33zkzg0zPCWHZLHS1jL0=",
-    "lastModified": 1795980735
+    "owner": "mangowm",
+    "repo": "mango",
+    "rev": "5c9fc99456af94af5a53c299b85badce2604900c",
+    "narHash": "sha256-VA0ZQAuMQV9gUcPsDvSwahKkUnn63bb2I8nxbw/tkw4=",
+    "lastModified": 1796081899
   },
   "nixpkgs": {
     "type": "github",

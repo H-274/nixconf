@@ -1,6 +1,6 @@
 {
   programs.noctalia = {
-    enabled = true;
+    enable = true;
     systemd.enable = true;
     settings = ./noctalia-config.toml;
   };

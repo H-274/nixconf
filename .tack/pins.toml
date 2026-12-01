@@ -32,9 +32,6 @@ url = "gh:nix-community/home-manager"
 [inputs.catppuccin]
 url = "gh:catppuccin/nix"
 
-[inputs.hyprland]
-url = "gh:hyprwm/Hyprland"
-
 [inputs.noctalia-greeter]
 url = "gh:noctalia-dev/noctalia-greeter"
 
@@ -43,6 +40,9 @@ url = "gh:socatlolmeow/drift"
 
 [inputs.disko]
 url = "gh:nix-community/disko/latest"
+
+[inputs.mangowm]
+url = "gh:mangowm/mango"
 
 [tack]
 recomposable = true

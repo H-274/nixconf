@@ -4,7 +4,7 @@
   ];
 
   home-manager.users.colours = {
-    home.stateVersion = "26.05";
+    home.stateVersion = "27.05";
     
     programs = {
       home-manager.enable = true;
