@@ -13,6 +13,8 @@
           specialArgs = { inherit inputs; };
           modules = [
             ./hosts/laptop
+            ./home/profiles/laptop
+
             disko.nixosModules.disko
           ];
         };
