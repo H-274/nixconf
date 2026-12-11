@@ -11,6 +11,7 @@ in
     enable = true;
     settings = {
       exec_once = "noctalia";
+      source_optional = "~/.config/mango/noctalia.conf";
 
       blur=1;
       blur_layer=0;
