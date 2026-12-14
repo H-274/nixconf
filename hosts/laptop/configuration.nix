@@ -32,6 +32,7 @@ in
   services.upower.enable = true;
   services.power-profiles-daemon.enable = true;
 
+  services.greetd.enable = true;
   services.displayManager.noctalia-greeter.enable = true;
 
   # Networking

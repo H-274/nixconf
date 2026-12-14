@@ -10,6 +10,7 @@
       home-manager.enable = true;
       texlive.enable = true;
       vesktop.enable = true;
+      obs-studio.enable = true;
     };
 
     imports = [
@@ -31,7 +32,6 @@
       recursive = true;
       source = ../../wallpapers;
     };
-
 
     # Integrations
     catppuccin.enable = true;

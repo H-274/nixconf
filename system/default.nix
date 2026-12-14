@@ -8,6 +8,8 @@
   services.xserver.enable = true;
   services.xserver.xkb = {
     layout = "ca";
-    variant = "";
+    variant = "multix";
   };
+
+  console.useXkbConfig = true;
 }

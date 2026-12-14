@@ -13,6 +13,9 @@ in
       exec_once = lib.mkIf config.programs.noctalia.enable "noctalia";
       source_optional = lib.mkIf config.programs.noctalia.enable "~/.config/mango/noctalia.conf";
 
+      xkb_rules_layout = "ca";
+      xkb_rules_variant = "multix";
+
       blur=1;
       blur_layer=0;
       blur_optimized=1;
