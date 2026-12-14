@@ -1,4 +1,4 @@
-{ inputs, ... }: 
+{ inputs, config, lib, ... }: 
 let
   tags = builtins.genList (i: toString (i+1)) 9;
 in
@@ -10,8 +10,8 @@ in
   wayland.windowManager.mango = {
     enable = true;
     settings = {
-      exec_once = "noctalia";
-      source_optional = "~/.config/mango/noctalia.conf";
+      exec_once = lib.mkIf config.programs.noctalia.enable "noctalia";
+      source_optional = lib.mkIf config.programs.noctalia.enable "~/.config/mango/noctalia.conf";
 
       blur=1;
       blur_layer=0;
